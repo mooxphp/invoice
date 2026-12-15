@@ -18,7 +18,7 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.2"
+        "moox/core": "5.3.3"
     },
     "suggest": {
         "moox/audit": "Audits invoices, lines, and allowances and charges (config key invoice.audit)"
@@ -47,7 +47,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.2",
+        "moox/devtools": "5.3.3",
         "pestphp/pest": "^4.7",
         "pestphp/pest-plugin-livewire": "^4.0"
     },
